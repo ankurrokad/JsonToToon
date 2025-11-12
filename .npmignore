@@ -1,0 +1,14 @@
+src/
+__tests__/
+*.test.ts
+tsconfig.json
+jest.config.js
+.gitignore
+.npmignore
+test-local.ts
+coverage/
+.idea/
+.vscode/
+*.log
+.DS_Store
+

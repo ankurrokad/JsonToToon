@@ -1,0 +1,33 @@
+{
+  "name": "JsonToToon",
+  "version": "1.0.0",
+  "description": "A TypeScript package to convert JSON to Toon format and vice versa",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist/**/*"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "prepublishOnly": "pnpm run build"
+  },
+  "keywords": [
+    "json",
+    "toon",
+    "converter",
+    "format",
+    "serialization"
+  ],
+  "author": "Ankur Rokad <ankurrokad@gmail.com>",
+  "license": "MIT",
+  "packageManager": "pnpm@10.12.4",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.10.1",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.4.5",
+    "typescript": "^5.9.3"
+  }
+}
