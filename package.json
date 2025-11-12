@@ -1,5 +1,5 @@
 {
-  "name": "JsonToToon",
+  "name": "json-to-toon-converter",
   "version": "1.0.0",
   "description": "A TypeScript package to convert JSON to Toon format and vice versa",
   "main": "./dist/index.js",
